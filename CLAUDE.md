@@ -47,3 +47,9 @@ pass `toolkit/accessibility/a11y-check.mjs` with the menu closed.
 - Site copy is bilingual: Hebrew first (RTL), English secondary.
 - Hebrew copy must read natural: no em-dashes and no AI-sounding phrasing.
 - Don't invent stats, logos or testimonials. Use a visible `[placeholder]` until there's real data.
+
+## Internal material lives elsewhere
+
+This repo is public. The sales deck, the handoff of open work, ad copy, the Google Business Profile
+texts and browser-agent prompts are in the private repo `takeitaizy/takeitaizy-sales` (start with its
+`HANDOFF.md`). Never copy any of it here.
